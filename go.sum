@@ -90,6 +90,8 @@ github.com/gofiber/contrib/v3/jwt v1.2.14 h1:IvbLmUmrBE/W6imbVw66cY1AuZPijnwc3jO
 github.com/gofiber/contrib/v3/jwt v1.2.14/go.mod h1:6Y0L5sRHjPGnyLA4nNo1Wc/ca4PjTQCsRlFrtVtVutM=
 github.com/gofiber/contrib/v3/jwt v1.2.15 h1:1il84VrtYksuVY/Yq0xbkPiFv2tAmURSgd6rJuG0Sdg=
 github.com/gofiber/contrib/v3/jwt v1.2.15/go.mod h1:UVO5P/HrDXQKKP0IyoBXl+RGeWQ9n9FETRjr+93nxaU=
+github.com/gofiber/contrib/v3/jwt v1.2.16 h1:kF7m8hkfdgw3rfrQxoh4t0UVRJLXo66J1r/PqRx6MVA=
+github.com/gofiber/contrib/v3/jwt v1.2.16/go.mod h1:xv781TrSCS/0R0WHTY8RJ6D8cxSUOLDSHFcuyz3a7PI=
 github.com/gofiber/fiber/v3 v3.3.0 h1:QBd3sYCqdy6Qs5gJYzSw4I4SbqL204jPqpdub/ueiw8=
 github.com/gofiber/fiber/v3 v3.3.0/go.mod h1:YH7/TAoRaU4kF8slDCtQuFJ1NzC+3MtxUI4KfvQtaIA=
 github.com/gofiber/fiber/v3 v3.4.0 h1:F0aND4vwZF7dR7cbvSwFQQEpBU902XHKWxrLsFBkVqw=
@@ -122,6 +124,8 @@ github.com/gofiber/schema v1.11.2 h1:NkzTdyXzizYw4Mtn7mfccl6mDvXTgbyN8bA6CDCwsis
 github.com/gofiber/schema v1.11.2/go.mod h1:I/XJCYksHGxe1zGTGH+v7EKyljGdahwQPlf1Cj0/Fqk=
 github.com/gofiber/schema v1.11.3 h1:dfO/6rctquQs6J7GJGKbGDUiBHq4naSAx3+PX6GdRiM=
 github.com/gofiber/schema v1.11.3/go.mod h1:I/XJCYksHGxe1zGTGH+v7EKyljGdahwQPlf1Cj0/Fqk=
+github.com/gofiber/schema v1.11.4 h1:F1a+gCtrIFCKzLPG17fB9Dk8a8Vag5Ub3DSK6Afauf4=
+github.com/gofiber/schema v1.11.4/go.mod h1:ASG2TF6FMXQpbB295Zs79Tk8AVuMVq86OxRjJ14PKss=
 github.com/gofiber/utils/v2 v2.1.0 h1:WSu4COJhJw9moNfJu2nQvaM9AFvAQ/nZbigjhHqKgOQ=
 github.com/gofiber/utils/v2 v2.1.0/go.mod h1:DdOgEVwQTi8cou/AKWPqhXOR4fHGRVhA/rEWL3IXG7Q=
 github.com/gofiber/utils/v2 v2.1.1 h1:kGnoGjwEnFW6w0x45W+kLlmMJvqBGkuUA4oMWKn/T/I=
@@ -136,6 +140,8 @@ github.com/gofiber/utils/v2 v2.6.5 h1:rU+8ao6LKi3fKOA3sEjfLv1T+2C2IwomeVmEKaqkr4
 github.com/gofiber/utils/v2 v2.6.5/go.mod h1:OqPxdhDW7fPz0dupDanqf4e5O15IyFKy724y/EY9RI4=
 github.com/gofiber/utils/v2 v2.6.6 h1:sQh7xRZSzcq6WG/l311J4GTbeJy0AcSf+9MEo8t6350=
 github.com/gofiber/utils/v2 v2.6.6/go.mod h1:AcFb3ONJbN3XKoJbDGJ3+lpZ4TFku9GGehB7cWMeic4=
+github.com/gofiber/utils/v2 v2.6.7 h1:xyc2BijMsPyxFJhNgHuoK7jOXrY1fX6P39I7kgvgi9s=
+github.com/gofiber/utils/v2 v2.6.7/go.mod h1:kdvahNnxsRI6+HkSl6tD1WLfUrGRSAhyvDoGuSb6VKA=
 github.com/gogo/protobuf v1.3.2 h1:Ov1cvc58UF3b5XjBnZv7+opcTcQFZebYjWzi34vdm4Q=
 github.com/gogo/protobuf v1.3.2/go.mod h1:P1XiOD3dCwIKUDQYPy72D8LYyHL2YPYrpS2s69NZV8Q=
 github.com/golang-jwt/jwt/v5 v5.3.1 h1:kYf81DTWFe7t+1VvL7eS+jKFVWaUnK9cB1qbwn63YCY=
@@ -287,6 +293,8 @@ github.com/valyala/fasthttp v1.82.0 h1:IdQvlpDLiVMIqMmXOgEMRm+1x+JAhQB7/fknYDNOx
 github.com/valyala/fasthttp v1.82.0/go.mod h1:1Fd1Iv36qOEq3SfEmpOm2vLQu7eWyHH/ai+W/wScPbM=
 github.com/valyala/fasthttp v1.83.0 h1:ItCR+a6Ul1dmWRHUGK5qMREcYcndRc8lRZTy6ygwGug=
 github.com/valyala/fasthttp v1.83.0/go.mod h1:cETsIctHKkn3rHp09ALVAfIVRzwtygQG2PetssxPwOw=
+github.com/valyala/fasthttp v1.84.0 h1:+GAQnGlmI7E00qoE9H71dEPC2OZxjz7LLxCQPIxCeBo=
+github.com/valyala/fasthttp v1.84.0/go.mod h1:447gLsZvQhIKIZef6gCivezjC4aQg8z0K2g4DeZLYqc=
 github.com/x448/float16 v0.8.4 h1:qLwI1I70+NjRFUR3zs1JPUCgaCXSh3SW62uAKT1mSBM=
 github.com/x448/float16 v0.8.4/go.mod h1:14CWIYCyZA/cWjXOioeEpHeN/83MdbZDRQHoFcYsOfg=
 github.com/xyproto/randomstring v1.0.5 h1:YtlWPoRdgMu3NZtP45drfy1GKoojuR7hmRcnhZqKjWU=
